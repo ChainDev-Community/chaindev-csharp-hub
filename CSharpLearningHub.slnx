@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/lessons/" />
+  <Folder Name="/lessons/01-variables-and-types/" />
+  <Folder Name="/lessons/01-variables-and-types/code/">
+    <Project Path="lessons/01-variables-and-types/code/Lesson01.csproj" />
+  </Folder>
+</Solution>
